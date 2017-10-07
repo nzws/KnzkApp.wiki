@@ -1,5 +1,3 @@
-# License
-
 ## [KnzkApp](https://github.com/KnzkDev/KnzkApp)
 
 >  This Source Code Form is subject to the terms of the Mozilla Public  
