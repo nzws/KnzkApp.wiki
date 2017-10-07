@@ -36,7 +36,7 @@
 
 ## [Bootstrap](https://github.com/twbs/bootstrap)
 
->  Copyright (c) 2011-2017 Twitter, Inc.
+>  Copyright (c) 2011-2017 Twitter, Inc.  
 >  Copyright (c) 2011-2017 The Bootstrap Authors
 >  
 >  Permission is hereby granted, free of charge, to any person obtaining a copy  
