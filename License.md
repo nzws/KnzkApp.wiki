@@ -57,20 +57,13 @@
 >  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN  
 >  THE SOFTWARE.
 
-## [EmojiOne](https://github.com/emojione/emojione/)
+## [Twitter Emoji (Twemoji)](https://github.com/twitter/twemoji)
 
->  #### EmojiOne Artwork
->  
->  *  Applies to all PNG files found in the emojione-assets repo as well as any adaptations made.
->  *  Free license: [emojione.com/developers/free-license](https://www.emojione.com/developers/free-license)
->  *  Premium license: [emojione.com/developers/premium-license](https://www.emojione.com/developers/premium-license)
->  
->  
->  #### EmojiOne Non-Artwork
->  
->  *  Applies to the Javascript, JSON, PHP, CSS, HTML files, and everything else not covered under the artwork license above, found in both the emojione and emojione-assets repos.
->  *  License: MIT
->  *  Complete Legal Terms: http://opensource.org/licenses/MIT
+> Copyright 2017 Twitter, Inc and other contributors
+>
+> Code licensed under the MIT License: http://opensource.org/licenses/MIT
+> 
+> Graphics licensed under CC-BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 ## [FontAwesome](https://github.com/FortAwesome/Font-Awesome/)
 
