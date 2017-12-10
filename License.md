@@ -1,5 +1,11 @@
 ## [KnzkApp](https://github.com/KnzkDev/KnzkApp)
 
+> 基本的に MPLv2.0 が適用されますが、バイナリの配布に関しては制限があります。
+> - KnzkDev Teamがビルドしたもの、他のユーザーがビルドしたものに関わらず、 ねじりわさび、Kibousoft LLC 以外がアプリストアで配布することを禁止します。
+> 
+> これは、似たようなアプリがあるという理由で配信が停止されるのを防ぐためです。ご了承下さい。  
+> なお、個人的にWeb上で配布すること(いわゆる野良アプリ)は MPLv2.0 の元であれば構いません。
+
 >  This Source Code Form is subject to the terms of the Mozilla Public  
 >  License, v. 2.0. If a copy of the MPL was not distributed with this  
 >  file, You can obtain one at http://mozilla.org/MPL/2.0/.
