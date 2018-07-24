@@ -1,1 +1,1 @@
-# Moved to [fossa.io](https://app.fossa.io/reports/cd534ba6-1fca-4084-b06c-9b799cbac765)
+## Moved to [Licenses](Licenses)
